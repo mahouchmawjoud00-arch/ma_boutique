@@ -1,5 +1,4 @@
-﻿
-import 'package:flutter/material.dart';
+﻿import 'package:flutter/material.dart';
 
 import 'main.dart';
 import 'produits_page.dart';
@@ -17,10 +16,22 @@ class HomePage extends StatelessWidget {
   Widget build(BuildContext context) {
     return Scaffold(
       backgroundColor: AppColors.white,
+
       appBar: AppBar(
-        title: const Text(
-          'Ma Boutique',
-          style: TextStyle(fontWeight: FontWeight.bold),
+        title: Row(
+          children: [
+            Image.asset(
+              'assets/logo.png',
+              height: 38,
+              width: 38,
+              fit: BoxFit.contain,
+            ),
+            const SizedBox(width: 10),
+            const Text(
+              'Ma Boutique',
+              style: TextStyle(fontWeight: FontWeight.bold),
+            ),
+          ],
         ),
         leading: Builder(
           builder: (context) => IconButton(
@@ -30,7 +41,6 @@ class HomePage extends StatelessWidget {
         ),
       ),
 
-      // Drawer moved to its own file
       drawer: MyDrawer(username: username),
 
       body: SingleChildScrollView(

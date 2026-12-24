@@ -1,4 +1,3 @@
-
 import 'package:flutter/material.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
@@ -45,16 +44,13 @@ class MyDrawer extends StatelessWidget {
             ),
             child: Column(
               crossAxisAlignment: CrossAxisAlignment.start,
-              mainAxisAlignment: MainAxisAlignment.end,
+              mainAxisAlignment: MainAxisAlignment.center,
               children: [
-                const CircleAvatar(
-                  radius: 27,
-                  backgroundColor: AppColors.orange,
-                  child: Icon(
-                    Icons.person,
-                    color: Colors.white,
-                    size: 32,
-                  ),
+                Image.asset(
+                  'assets/logo.png',
+                  height: 65,
+                  width: 150,
+                  fit: BoxFit.contain,
                 ),
                 const SizedBox(height: 12),
                 Text(
@@ -72,6 +68,7 @@ class MyDrawer extends StatelessWidget {
               ],
             ),
           ),
+
           ListTile(
             leading: const Icon(
               Icons.home,
@@ -81,6 +78,7 @@ class MyDrawer extends StatelessWidget {
             selected: true,
             onTap: () => Navigator.pop(context),
           ),
+
           ListTile(
             leading: const Icon(Icons.shopping_bag_outlined),
             title: const Text('Produits'),
@@ -94,6 +92,7 @@ class MyDrawer extends StatelessWidget {
               );
             },
           ),
+
           ListTile(
             leading: const Icon(Icons.info_outline),
             title: const Text('À propos'),
@@ -107,7 +106,9 @@ class MyDrawer extends StatelessWidget {
               );
             },
           ),
+
           const Divider(),
+
           ListTile(
             leading: const Icon(
               Icons.logout,

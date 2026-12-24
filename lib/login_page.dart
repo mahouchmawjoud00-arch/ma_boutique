@@ -88,17 +88,11 @@ class _LoginPageState extends State<LoginPage> {
               child: Column(
                 mainAxisSize: MainAxisSize.min,
                 children: [
-                  Container(
-                    padding: const EdgeInsets.all(18),
-                    decoration: BoxDecoration(
-                      color: AppColors.orange.withValues(alpha: 0.15),
-                      shape: BoxShape.circle,
-                    ),
-                    child: const Icon(
-                      Icons.shopping_bag_rounded,
-                      size: 55,
-                      color: AppColors.orange,
-                    ),
+                  Image.asset(
+                    'assets/logo.png',
+                    width: 150,
+                    height: 120,
+                    fit: BoxFit.contain,
                   ),
                   const SizedBox(height: 20),
                   const Text(
@@ -161,4 +155,3 @@ class _LoginPageState extends State<LoginPage> {
     );
   }
 }
-

@@ -1,4 +1,3 @@
-
 import 'package:flutter/material.dart';
 import 'main.dart';
 
@@ -10,9 +9,20 @@ class AproposPage extends StatelessWidget {
     return Scaffold(
       backgroundColor: AppColors.white,
       appBar: AppBar(
-        title: const Text(
-          'À propos',
-          style: TextStyle(fontWeight: FontWeight.bold),
+        title: Row(
+          children: [
+            Image.asset(
+              'assets/logo.png',
+              width: 38,
+              height: 38,
+              fit: BoxFit.contain,
+            ),
+            const SizedBox(width: 10),
+            const Text(
+              'À propos',
+              style: TextStyle(fontWeight: FontWeight.bold),
+            ),
+          ],
         ),
       ),
       body: Center(
@@ -21,14 +31,11 @@ class AproposPage extends StatelessWidget {
           child: Column(
             mainAxisAlignment: MainAxisAlignment.center,
             children: [
-              const CircleAvatar(
-                radius: 65,
-                backgroundColor: AppColors.softGray,
-                child: Icon(
-                  Icons.person,
-                  size: 75,
-                  color: AppColors.navy,
-                ),
+              Image.asset(
+                'assets/logo.png',
+                width: 180,
+                height: 150,
+                fit: BoxFit.contain,
               ),
               const SizedBox(height: 25),
               const Text(
